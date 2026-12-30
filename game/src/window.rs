@@ -66,7 +66,7 @@ impl Window {
         let sdl = sdl3::init()?;
         let video = sdl.video()?;
         video.gl_attr().set_context_profile(sdl3::video::GLProfile::Compatibility);
-        let window = video.window("Jasdeep", 1024, 510).opengl().build()?;
+        let window = video.window("Maze Runner", 1024, 510).opengl().fullscreen().build()?;
         let _context = window.gl_create_context()?;
         video.gl_set_swap_interval(sdl3::video::SwapInterval::VSync)?;
         let mut texture = 0;
